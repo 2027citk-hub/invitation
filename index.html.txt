@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة زفاف محمد وفرح</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-gold: #b8860b;
+            --bg-color: #fcfaf7;
+            --text-color: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            font-family: 'Amiri', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 450px;
+            padding: 50px 30px;
+            text-align: center;
+            border: 1px solid #eee;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border-radius: 5px;
+        }
+
+        /* إطار ذهبي داخلي */
+        .card::after {
+            content: '';
+            position: absolute;
+            top: 15px;
+            bottom: 15px;
+            left: 15px;
+            right: 15px;
+            border: 1px solid var(--gold);
+            pointer-events: none;
+        }
+
+        .bismillah {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 1.5rem;
+            color: var(--dark-gold);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 2.8rem;
+            color: var(--text-color);
+            margin: 10px 0;
+        }
+
+        .names {
+            font-size: 2.2rem;
+            color: var(--gold);
+            margin: 25px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .names span {
+            display: block;
+        }
+
+        .invitation-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .details {
+            border-top: 1px double var(--gold);
+            border-bottom: 1px double var(--gold);
+            padding: 20px 0;
+            margin: 20px 0;
+        }
+
+        .details p {
+            margin: 5px 0;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .footer-logo {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #aaa;
+            letter-spacing: 2px;
+        }
+
+        /* حركات بسيطة عند الفتح */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            animation: fadeIn 1.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="bismillah">بسم الله الرحمن الرحيم</div>
+        
+        <p style="font-size: 0.9rem; color: #888;">"وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا"</p>
+
+        <h1>دعوة زفاف</h1>
+
+        <div class="names">
+            <span>محمد</span>
+            <span style="font-size: 1.5rem;">&</span>
+            <span>فرح</span>
+        </div>
+
+        <div class="invitation-text">
+            بكل حب ومودة، نتشرف بدعوتكم لحضور حفل زفافنا، <br>
+            فحضوركم يسعدنا ويتمم فرحتنا.
+        </div>
+
+        <div class="details">
+            <p>التاريخ: الأحد، 5 أبريل 2026</p>
+            <p>المكان: فندق ريتز كارلتون - القاعة الكبرى</p>
+        </div>
+
+        <div class="footer-logo">
+            M & F | 2026
+        </div>
+    </div>
+
+</body>
+</html>
